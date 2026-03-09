@@ -1,0 +1,8 @@
+services:
+  server:
+    image: httpd
+    
+    volumes:
+      - /compose/srv-apache/app:/usr/local/apache2/htdocs/
+    ports:
+      -  80:80
